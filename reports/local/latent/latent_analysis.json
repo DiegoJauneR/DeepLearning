@@ -1,0 +1,21 @@
+{
+  "model_type": "vae",
+  "n_encoded_images": 256,
+  "pca_explained_variance_ratio": [
+    0.07333843410015106,
+    0.0683821439743042
+  ],
+  "latent_std_mean": 0.8551360368728638,
+  "paths": {
+    "pca": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\latent\\latent_pca.png",
+    "interpolation": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\latent\\latent_interpolation.png",
+    "samples": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\latent\\prior_samples.png",
+    "traversal": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\latent\\latent_traversal.png"
+  },
+  "interpretation": "PCA e interpolaciones son descriptivas. Ningún eje se asume asociado a género, expresión o identidad.",
+  "prior_seed": 42,
+  "generated_pairwise_mse_mean": 0.06603218615055084,
+  "generated_pixel_variance_mean": 0.03198434039950371,
+  "reference_pixel_variance_mean": 0.05686284974217415,
+  "diversity_note": "La varianza y distancia entre muestras solo detectan similitud global; no miden realismo ni demuestran ausencia de colapso."
+}

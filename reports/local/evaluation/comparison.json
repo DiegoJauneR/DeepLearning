@@ -1,0 +1,22 @@
+[
+  {
+    "model": "AE",
+    "run": "outputs\\local\\ae",
+    "best_epoch": 19,
+    "parameters": 479811,
+    "n_images": 1247,
+    "mse": 0.02000730962110885,
+    "mae": 0.10258177862037347,
+    "psnr_mean_db": 17.231685194858287
+  },
+  {
+    "model": "VAE",
+    "run": "outputs\\local\\vae",
+    "best_epoch": 19,
+    "parameters": 545379,
+    "n_images": 1247,
+    "mse": 0.02109496103063429,
+    "mae": 0.1069838503598211,
+    "psnr_mean_db": 16.96899600055759
+  }
+]

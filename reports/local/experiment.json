@@ -1,0 +1,22 @@
+{
+  "latent_dim": 32,
+  "base_channels": 16,
+  "kl_warmup_epochs": 10,
+  "epochs": 20,
+  "seed": 42,
+  "batch_size": 64,
+  "beta": 0.001,
+  "learning_rate": 0.001,
+  "num_workers": 0,
+  "device": "auto",
+  "checkpoint_every": 5,
+  "max_samples": 8192,
+  "split_seed": 42,
+  "data_dir": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\data\\raw",
+  "n_images": 12496,
+  "models": [
+    "ae",
+    "vae"
+  ],
+  "threads": 4
+}
