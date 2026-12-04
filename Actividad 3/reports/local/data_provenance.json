@@ -1,0 +1,13 @@
+{
+  "sha256": "60f4334661d70d97b9cd061b9316fb0974485117f0af3153deb17adab59e7e93",
+  "total_available": 63565,
+  "used": 12496,
+  "counts": {
+    "train": 9990,
+    "val": 1259,
+    "test": 1247
+  },
+  "seed": 42,
+  "max_samples": 8192,
+  "exact_duplicates_grouped": true
+}

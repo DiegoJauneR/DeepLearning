@@ -1,0 +1,14 @@
+{
+  "model_type": "vae",
+  "epochs": 20,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "latent_dim": 32,
+  "base_channels": 16,
+  "beta": 0.001,
+  "kl_warmup_epochs": 10,
+  "seed": 42,
+  "num_workers": 0,
+  "device": "auto",
+  "checkpoint_every": 5
+}

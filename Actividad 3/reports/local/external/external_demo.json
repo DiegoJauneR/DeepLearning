@@ -1,0 +1,27 @@
+{
+  "source_image": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\assets\\external_face.png",
+  "original_size": [
+    256,
+    256
+  ],
+  "original_format": "PNG",
+  "metrics": [
+    {
+      "model": "ae",
+      "checkpoint": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\ae\\best.pt",
+      "n_images": 1,
+      "mse": 0.02510533481836319,
+      "mae": 0.1136416420340538,
+      "psnr_mean_db": 16.00234031677246
+    },
+    {
+      "model": "vae",
+      "checkpoint": "C:\\Users\\XZXdi\\OneDrive - st-taxconsultores.com\\Documentos\\GitHub\\DeepLearning\\outputs\\local\\vae\\best.pt",
+      "n_images": 1,
+      "mse": 0.02820584923028946,
+      "mae": 0.12811017036437988,
+      "psnr_mean_db": 15.496607780456543
+    }
+  ],
+  "note": "Una sola imagen externa demuestra inferencia; no mide generalización poblacional."
+}
